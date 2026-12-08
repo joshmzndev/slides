@@ -152,10 +152,8 @@ answer: An example is using tamper-resistant stickers.
 
 ---
 
-```llm:image
-prompt: Tamper-resistant stickers or tape being used in USB sticks or safe boxes.
-
-```
+![bg contain](../../images/integrity/tamper-resistant-stickers-or-tape-being-.png)
+<!-- llm prompt: Tamper-resistant stickers or tape being used in USB sticks or safe boxes. -->
 
 
 ---
