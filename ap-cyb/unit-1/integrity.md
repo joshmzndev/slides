@@ -140,6 +140,26 @@ answer: It is making sure that the file you are using or the message that you ar
 
 ---
 
+<!-- _class: best-answer -->
+
+## What is a low-tech (or physical) way to protect integrity?
+### For example, if I want to make sure a file or message in a box is not modified.
+
+<!--question
+ask: What is a low-tech (or physical) way to protect integrity?
+answer: An example is using tamper-resistant stickers.
+-->
+
+---
+
+```llm:image
+prompt: Tamper-resistant stickers or tape being used in USB sticks or safe boxes.
+
+```
+
+
+---
+
 # fin
 
 ---

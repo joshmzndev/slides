@@ -82,6 +82,16 @@
       "answers": [
         "It is making sure that the file you are using or the message that you are receiving is correct and unmodified."
       ]
+    },
+    {
+      "id": "q-6a53314b560e",
+      "order": 9,
+      "slide": 19,
+      "ask": "What is a low-tech (or physical) way to protect integrity?",
+      "options": {},
+      "answers": [
+        "An example is using tamper-resistant stickers."
+      ]
     }
   ]
 }
