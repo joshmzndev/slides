@@ -1,0 +1,87 @@
+{
+  "schema": 2,
+  "deck": "ap-cyb/unit-1/integrity",
+  "title": "Integrity",
+  "questions": [
+    {
+      "id": "q-378cfe3f2fc8",
+      "order": 1,
+      "slide": 1,
+      "ask": "What is confidentiality in Cybersecurity?",
+      "options": {},
+      "answers": [
+        "It is protecting information or access so that it is not seen or used by unauthorized people."
+      ]
+    },
+    {
+      "id": "q-a00afc8d9e4c",
+      "order": 2,
+      "slide": 10,
+      "ask": "What is integrity?",
+      "options": {},
+      "answers": [
+        "It is making sure that the file you are using or the message that you are receiving is correct and unmodified."
+      ]
+    },
+    {
+      "id": "q-5418a3079b28",
+      "order": 3,
+      "slide": 13,
+      "ask": "How does cryptographic hashing help with integrity?",
+      "options": {},
+      "answers": [
+        "Hashing gives us something to easily compare to see differences in the message or file."
+      ]
+    },
+    {
+      "id": "q-5418a3079b28-2",
+      "order": 4,
+      "slide": 14,
+      "ask": "How does cryptographic hashing help with integrity?",
+      "options": {},
+      "answers": [
+        "Hashing gives us something to easily compare to see differences in the message or file."
+      ]
+    },
+    {
+      "id": "q-e9e00a9e5603",
+      "order": 5,
+      "slide": 15,
+      "ask": "What is the difference between confidentiality and integrity?",
+      "options": {},
+      "answers": [
+        "Confidentiality cares about not being seen. Integrity cares about not being fooled."
+      ]
+    },
+    {
+      "id": "q-e9e00a9e5603-2",
+      "order": 6,
+      "slide": 16,
+      "ask": "What is the difference between confidentiality and integrity?",
+      "options": {},
+      "answers": [
+        "Confidentiality cares about not being seen. Integrity cares about not being fooled."
+      ]
+    },
+    {
+      "id": "q-a00afc8d9e4c-2",
+      "order": 7,
+      "slide": 17,
+      "ask": "What is integrity?",
+      "options": {},
+      "answers": [
+        "It is making sure that the file you are using or the message that you are receiving is correct and unmodified."
+      ]
+    },
+    {
+      "id": "q-a00afc8d9e4c-3",
+      "order": 8,
+      "slide": 18,
+      "ask": "What is integrity?",
+      "options": {},
+      "answers": [
+        "It is making sure that the file you are using or the message that you are receiving is correct and unmodified."
+      ]
+    }
+  ]
+}

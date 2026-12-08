@@ -1,0 +1,37 @@
+{
+  "schema": 2,
+  "deck": "ap-cyb/unit-1/availability",
+  "title": "Availability",
+  "questions": [
+    {
+      "id": "q-0c5ae752c739",
+      "order": 1,
+      "slide": 1,
+      "ask": "What is integrity in Cybersecurity?",
+      "options": {},
+      "answers": [
+        "It is making sure that the message or file you are receiving is unmodified."
+      ]
+    },
+    {
+      "id": "q-f17efaba4fe8",
+      "order": 2,
+      "slide": 9,
+      "ask": "What is availability?",
+      "options": {},
+      "answers": [
+        "It is making sure your resources can be used."
+      ]
+    },
+    {
+      "id": "q-f17efaba4fe8-2",
+      "order": 3,
+      "slide": 10,
+      "ask": "What is availability?",
+      "options": {},
+      "answers": [
+        "It is making sure your resources can be used."
+      ]
+    }
+  ]
+}
