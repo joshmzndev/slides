@@ -24,13 +24,13 @@
       ]
     },
     {
-      "id": "q-f17efaba4fe8-2",
+      "id": "q-e79fea99de8b",
       "order": 3,
-      "slide": 10,
-      "ask": "What is availability?",
+      "slide": 11,
+      "ask": "What is ransomware?",
       "options": {},
       "answers": [
-        "It is making sure your resources can be used."
+        "A malicious program that encrypts your files and holds it for ransom."
       ]
     }
   ]

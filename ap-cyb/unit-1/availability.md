@@ -51,20 +51,9 @@ answer: It is making sure that the message or file you are receiving is unmodifi
 <!-- llm prompt: A hacker using a hammer to break a server. -->
 ---
 
-<!-- _class: wrong-answer -->
-
-## What is integrity?
-
-<!--question
-ask: What is availability?
-answer: It is making sure your resources can be used.
--->
-
----
-
 <!-- _class: best-answer -->
 
-## What is integrity?
+## What is availability?
 
 <!--question
 ask: What is availability?
@@ -77,7 +66,24 @@ answer: It is making sure your resources can be used.
 
 ---
 
-# ransomware
+<!-- _class: answer-modes -->
+
+## What is ransomware?
+
+<!--question
+ask: What is ransomware?
+answer: A malicious program that encrypts your files and holds it for ransom. 
+-->
+
+---
+
+## public key
+## private key
+
+---
+
+## ~~availability~~
+## encrypted, need private key
 
 ---
 
