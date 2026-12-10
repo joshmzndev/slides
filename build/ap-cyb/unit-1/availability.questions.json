@@ -32,6 +32,16 @@
       "answers": [
         "A malicious program that encrypts your files and holds it for ransom."
       ]
+    },
+    {
+      "id": "q-e79fea99de8b-2",
+      "order": 4,
+      "slide": 12,
+      "ask": "What is ransomware?",
+      "options": {},
+      "answers": [
+        "A malicious program that encrypts your files and holds it for ransom."
+      ]
     }
   ]
 }

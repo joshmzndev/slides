@@ -66,7 +66,18 @@ answer: It is making sure your resources can be used.
 
 ---
 
-<!-- _class: answer-modes -->
+<!-- _class: wrong-answer -->
+
+## What is ransomware?
+
+<!--question
+ask: What is ransomware?
+answer: A malicious program that encrypts your files and holds it for ransom. 
+-->
+
+---
+
+<!-- _class: best-answer -->
 
 ## What is ransomware?
 
