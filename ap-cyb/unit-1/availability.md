@@ -88,6 +88,10 @@ answer: A malicious program that encrypts your files and holds it for ransom.
 
 ---
 
+## How can *you* make your own ransomware?
+
+---
+
 ## public key
 ## private key
 
